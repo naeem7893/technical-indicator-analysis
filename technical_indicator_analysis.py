@@ -679,7 +679,7 @@ for old_file in latest_folder.glob("*.png"):
     old_file.unlink()
 
 first_stock = chart_stocks[0]
-for name in ("MACD", "RSI", "BOLLINGER"):
+for name in ENABLED_INDICATORS:
     if (first_stock, name) in chart_paths:
         shutil.copy(chart_paths[(first_stock, name)], latest_folder / f"{name.lower()}_latest.png")
 
