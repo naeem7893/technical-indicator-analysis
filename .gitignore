@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Price data is usually licensed and is not stored in the repository
+data/
+*.xlsx
+*.xls
+*.csv
+
+# Results are large; only outputs/latest/ (three pictures) is kept in Git
+outputs/*
+!outputs/latest/
